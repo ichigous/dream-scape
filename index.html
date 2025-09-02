@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DREAM()SCAPE | NCT DREAM 6th Mini Albumn</title>
+        <link rel="icon" type="image/x-icon" href="https://static.vecteezy.com/system/resources/previews/027/970/932/non_2x/red-butterfly-glitter-on-transparent-background-butterfly-icon-design-for-decorating-background-wallpaper-illustration-free-png.png">
+        <style>
+                 @keyframes bkgd {
+                    from {opacity: 0%; filter: blur(25px)}
+                    to {opacity: 100%; filter: blur(0px)}
+                }
+                @keyframes songs {
+                    from {opacity: 0%; margin-top: 0vw;}
+                    to {opacity: 100%; margin-top: 0.5vw;}
+                }
+                @keyframes header1 {
+                    from {opacity: 0%; filter: blur(25px); margin-top: 3.5vw;}
+                    to {opacity: 100%; filter: blur(0px); margin-top: 5vw;}
+                }
+                @keyframes header2 {
+                    from {opacity: 0%; filter: blur(25px)}
+                    to {opacity: 100%; filter: blur(0px)}
+                }
+                body{
+                    margin-top: 0%;
+                    margin-left: 0%;
+                    font-family: "Playfair Display", serif;
+                    background-color: black;
+                }
+                #bgig{
+                    position: fixed;
+                    left: 0;
+                    bottom: 0;
+                    width: 100%;
+                    height: 100%;
+                    background-image: url(https://pbs.twimg.com/media/GIAmJaFW8AArWJp?format=jpg&name=4096x4096);
+                    background-size: cover;
+                    z-index: -2;
+                }    
+                #bgcv{
+                    position:fixed;
+                    left: 0;
+                    bottom: 0;
+                    width: 100%;
+                    height: 75%;
+                    background-image: linear-gradient(transparent, black);
+                    z-index: -1;
+                }
+                #bgcv, #bgig{
+                    animation-name: bkgd;
+                    animation-duration: 3s;
+                    animation-timing-function: ease-in-out;
+                }
+                #songs{
+                    display: inline;
+                }
+                .spo{
+                    float: left;
+                    width: 4vw;
+                    border: 0, solid;
+                    border-radius: 5px;
+                }
+                #s01, #s03, #s05{
+                    float: left;
+                    margin-left: 33vw;
+                    width: 15vw;
+                    height: 4vw;
+                    padding: .5%;
+                    background-color: rgb(0,0,0,.85);
+                    border: 0, solid;
+                    border-radius: .5vw;
+                }
+                #s02, #s04, #s06{
+                    float: right;
+                    margin-right: 33vw;
+                    width: 15vw;
+                    height: 4vw;
+                    padding: .5%;
+                    background-color: rgb(0,0,0,.85);
+                    border: 0, solid;
+                    border-radius: .5vw;
+                }
+                #s01, #s02, #s03, #s04{
+                    margin-bottom: 0.25vw;
+                }
+                #s01, #s02{
+                    animation-name: songs;
+                    animation-duration: 1.5s;
+                    animation-timing-function: ease-in;
+                    animation-fill-mode: both;
+                    animation-delay: 4.3s;
+                }   
+                #s03, #s04{
+                    animation-name: songs;
+                    animation-duration: 1.5s;
+                    animation-timing-function: ease-in-out;
+                    animation-fill-mode: both;
+                    animation-delay: 5.5s;
+                }  
+                #s05, #s06{
+                    animation-name: songs;
+                    animation-duration: 1.5s;
+                    animation-timing-function: ease-in;
+                    animation-fill-mode: both;
+                    animation-delay: 6.5s;
+                }  
+                .trk{
+                    color: #963532;
+                    margin-left: 5vw;
+                    font-size: 0.95vw;
+                    margin-top: 0.65vw;
+                    margin-bottom: auto;
+                }
+                h1{
+                    color: #e6e6e6;
+                    text-align: center;
+                    font-size: 5vw;
+                    font-style: italic;
+                    font-weight: 500;
+                    margin-top: 5vw;
+                    animation-name: header1;
+                    animation-duration: 2.4s;
+                    animation-timing-function: ease-in-out;
+                    animation-fill-mode: both;
+                    animation-delay: 1s;
+                }
+                h2{
+                    color: #e6e6e6;
+                    text-align: center;
+                    font-size: 1.5vw;
+                    font-style: italic;
+                    font-weight: 400;
+                    margin-top: -3.25vw;
+                    margin-bottom: 4.5vw;
+                    animation-name: header2;
+                    animation-duration: 2s;
+                    animation-timing-function: ease-in-out;
+                    animation-fill-mode: both;
+                    animation-delay: 2.5s;
+                }
+
+                footer{
+                    background-color: #963532;
+                    position: fixed;
+                    width: 100%;
+                    height: 4vw;
+                    bottom: 0;
+                }
+                .ftrtxt{
+                    color: #e6e6e6;
+                    text-align: center;
+                    font-size: 0.75vw;
+                    font-family: "Playfair Display", serif;
+                    font-size: 0.85vw;
+                    margin-top: 1.25vw;
+                }
+                .mico{
+                    z-index: 1;
+                    position: relative;
+                    left: 9.5vw;
+                    bottom: 1.9vw;
+                    font-size: 0.95vw;
+                    color: #e6e6e6;
+                }
+                a:link{
+                    color: #e6e6e6;
+                    text-decoration: none;
+                }
+                a:visited{
+                    color:#651815;
+                    text-decoration: none;
+                }
+                a:hover{
+                    color:#963532;
+                    text-decoration: none;
+                }
+        </style>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=globe_asia" />
+
+        <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+    </head>
+    <body>
+
+        <div id="bgig"></div>
+
+        <h1>DREAM( )SCAPE</h1>
+        <h2>NCT DREAM 6th Mini Album</h2>
+
+        <div class="songs">
+
+            <div id="s01">
+                <img class="spo" src="https://preview.redd.it/nct-dream-dream-scape-teaser-schedule-and-profile-picture-v0-ow8nrenw4cmc1.png?width=640&crop=smart&auto=webp&s=e53856c635ee7a5a5f1f685ecd573d3fb0f135d3">
+                <p class="trk"><b>Track 01</b><br><em>icantfeelanything</em></p>
+                <div class="mico"><a href="https://youtu.be/tJGTWw_YcCM?feature=shared" target="_blank">▶</a></div>
+            </div>
+            <div id="s02">
+                <img class="spo" src="https://preview.redd.it/nct-dream-dream-scape-teaser-schedule-and-profile-picture-v0-ow8nrenw4cmc1.png?width=640&crop=smart&auto=webp&s=e53856c635ee7a5a5f1f685ecd573d3fb0f135d3">
+                <p class="trk"><b>Track 02</b><br><em>Smoothie</em></p>
+                <div class="mico"><a href="https://youtu.be/qQOj-oKhItw?feature=shared" target="_blank">▶</a></div>
+            </div>
+
+           <div id="s03">
+                <img class="spo" src="https://preview.redd.it/nct-dream-dream-scape-teaser-schedule-and-profile-picture-v0-ow8nrenw4cmc1.png?width=640&crop=smart&auto=webp&s=e53856c635ee7a5a5f1f685ecd573d3fb0f135d3">
+                <p class="trk"><b>Track 03</b><br><em>BOX</em></p>
+                <div class="mico"><a href="https://youtu.be/rYVomiI21EM?feature=shared" target="_blank">▶</a></div>
+            </div>
+            <div id="s04">
+                <img class="spo" src="https://preview.redd.it/nct-dream-dream-scape-teaser-schedule-and-profile-picture-v0-ow8nrenw4cmc1.png?width=640&crop=smart&auto=webp&s=e53856c635ee7a5a5f1f685ecd573d3fb0f135d3">
+                <p class="trk"><b>Track 04</b><br><em>Carat Cake</em></p>
+                <div class="mico"><a href="https://youtu.be/Gcu62VJbYTE?feature=shared" target="_blank">▶</a></div>
+            </div>
+
+            <div id="s05">
+                <img class="spo" src="https://preview.redd.it/nct-dream-dream-scape-teaser-schedule-and-profile-picture-v0-ow8nrenw4cmc1.png?width=640&crop=smart&auto=webp&s=e53856c635ee7a5a5f1f685ecd573d3fb0f135d3">
+                <p class="trk"><b>Track 05</b><br><em>UNKNOWN</em></p>
+                <div class="mico"><a href="https://youtu.be/UgVPGQMLP5s?feature=shared" target="_blank">▶</a></div>
+            </div>
+            <div id="s06">
+                <img class="spo" src="https://preview.redd.it/nct-dream-dream-scape-teaser-schedule-and-profile-picture-v0-ow8nrenw4cmc1.png?width=640&crop=smart&auto=webp&s=e53856c635ee7a5a5f1f685ecd573d3fb0f135d3">
+                <p class="trk"><b>Track 06</b><br><em>숨 (Breathing)</em></p>
+                <div class="mico"><a href="https://youtu.be/6vY0RtXelSM?feature=shared" target="_blank">▶</a></div>
+            </div>
+            
+        </div>
+
+        <footer>
+            <p class="ftrtxt">SM Entertainment | NCT DREAM</p>
+        </footer>
+
+        <div id="bgcv"></div>
+
+    </body>
+</html>
